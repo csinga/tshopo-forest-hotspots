@@ -1,0 +1,34 @@
+[
+  {
+    "area": "A",
+    "status": "persistent",
+    "current_run": 2,
+    "high_years": 3,
+    "observed": 4,
+    "last_pct": 4
+  },
+  {
+    "area": "B",
+    "status": "recent",
+    "current_run": 1,
+    "high_years": 1,
+    "observed": 4,
+    "last_pct": 8
+  },
+  {
+    "area": "C",
+    "status": "below threshold",
+    "current_run": 0,
+    "high_years": 1,
+    "observed": 3,
+    "last_pct": 1
+  },
+  {
+    "area": "D",
+    "status": "below threshold",
+    "current_run": 0,
+    "high_years": 0,
+    "observed": 4,
+    "last_pct": 0
+  }
+]
